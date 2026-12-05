@@ -1,0 +1,12 @@
+{
+  "appId": "com.kaleidrop.game",
+  "appName": "Kaleidrop",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#030308"
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
